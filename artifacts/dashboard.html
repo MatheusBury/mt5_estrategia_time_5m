@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Dashboard - Momentum Forward Test</title>
+<style>
+  body { font-family: 'Segoe UI', sans-serif; margin: 20px; background: #0d1117; color: #c9d1d9; }
+  h1, h2, h3 { color: #58a6ff; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px; margin: 12px 0; }
+  .metric { display: inline-block; margin: 8px 16px; text-align: center; }
+  .metric .value { font-size: 24px; font-weight: bold; }
+  .metric .label { font-size: 12px; color: #8b949e; }
+  .positive { color: #3fb950; }
+  .negative { color: #f85149; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #30363d; }
+  th { color: #8b949e; font-size: 12px; text-transform: uppercase; }
+  .position-row:hover { background: #1c2128; }
+  img { max-width: 100%; border-radius: 8px; margin: 12px 0; }
+  .status-badge { display: inline-block; padding: 4px 12px; border-radius: 12px; font-weight: bold; font-size: 14px; }
+  .status-active { background: #1f6feb22; color: #58a6ff; border: 1px solid #1f6feb; }
+  .status-frozen { background: #3fb95022; color: #3fb950; border: 1px solid #3fb950; }
+</style></head>
+<body>
+<div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+  <h1 style="margin:0;">Momentum Cross-Sectional</h1>
+  <span class="status-badge status-frozen">CONGELADA</span>
+  <span class="status-badge status-active">FORWARD TEST</span>
+</div>
+<p style="color:#8b949e;">Gerado em 30/05/2026 17:30</p>
+
+<div class="card">
+  <h3>Resumo</h3>
+  <div class="metric"><div class="value negative">R$ 99,950</div><div class="label">Equity</div></div>
+  <div class="metric"><div class="value negative">-0.0%</div><div class="label">Retorno Total</div></div>
+  <div class="metric"><div class="value">R$ 0</div><div class="label">Caixa</div></div>
+  <div class="metric"><div class="value">15</div><div class="label">Posicoes</div></div>
+  <div class="metric"><div class="value">0</div><div class="label">Trades</div></div>
+  <div class="metric"><div class="value">0%</div><div class="label">Win Rate</div></div>
+  <div class="metric"><div class="value positive">R$ +0</div><div class="label">P&L Fechado</div></div>
+</div>
+
+<div class="card">
+  <h3>Curva de Equity</h3>
+  <img src="equity_chart.png?1780173004" alt="Equity Curve">
+</div>
+
+<div class="card">
+  <h3>Posicoes Abertas (15)</h3>
+  <table>
+    <tr><th>Ativo</th><th>Setor</th><th>Entrada</th><th>Preco</th><th>Qtd</th><th>Valor</th></tr>
+    <tr class="position-row"><td>ABEV3</td><td>Alimentos</td><td>2026-05-29</td><td>R$ 16.22</td><td>411</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>ALOS3</td><td>Varejo</td><td>2026-05-29</td><td>R$ 28.37</td><td>235</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>BBSE3</td><td>Seguros</td><td>2026-05-29</td><td>R$ 35.25</td><td>189</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>BRAP4</td><td>Holding</td><td>2026-05-29</td><td>R$ 23.20</td><td>287</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>CXSE3</td><td>ServicosFinanceiros</td><td>2026-05-29</td><td>R$ 17.80</td><td>375</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>EGIE3</td><td>Energia</td><td>2026-05-29</td><td>R$ 33.17</td><td>201</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>IRBR3</td><td>Seguros</td><td>2026-05-29</td><td>R$ 51.51</td><td>129</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>ITUB4</td><td>Bancos</td><td>2026-05-29</td><td>R$ 39.87</td><td>167</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>PETR4</td><td>OleoGas</td><td>2026-05-29</td><td>R$ 41.87</td><td>159</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>PRIO3</td><td>OleoGas</td><td>2026-05-29</td><td>R$ 62.50</td><td>107</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>RENT3</td><td>Transporte</td><td>2026-05-29</td><td>R$ 41.91</td><td>158</td><td>R$ 6,617</td></tr>
+    <tr class="position-row"><td>SAPR11</td><td>Utilidades</td><td>2026-05-29</td><td>R$ 38.13</td><td>175</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>SEER3</td><td>Educacao</td><td>2026-05-29</td><td>R$ 11.64</td><td>573</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>UGPA3</td><td>OleoGas</td><td>2026-05-29</td><td>R$ 25.86</td><td>258</td><td>R$ 6,667</td></tr>
+    <tr class="position-row"><td>VALE3</td><td>Mineracao</td><td>2026-05-29</td><td>R$ 82.45</td><td>81</td><td>R$ 6,667</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>Ultimos Trades ({len(recent)})</h3>
+  <table>
+    <tr><th>Ativo</th><th>Entrada</th><th>Saida</th><th>P&L</th><th>Motivo</th></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>Configuracao Congelada</h3>
+  <table>
+    <tr><td>Ativos</td><td>15 long-only</td></tr>
+    <tr><td>Lookback</td><td>126 dias</td></tr>
+    <tr><td>Hold</td><td>3 meses (trimestral)</td></tr>
+    <tr><td>Setor max</td><td>4 por setor</td></tr>
+    <tr><td>Stop-loss</td><td>-25% trailing</td></tr>
+    <tr><td>Liquidez</td><td>Exclui 20% menos liquidos</td></tr>
+    <tr><td>Custos</td><td>0.04% one-way</td></tr>
+  </table>
+</div>
+
+<p style="color:#8b949e; font-size:12px; text-align:center;">
+  Estrategia CONGELADA — Nenhuma modificacao desde Jul/2026
+</p>
+</body></html>

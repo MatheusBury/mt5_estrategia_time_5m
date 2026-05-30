@@ -1,0 +1,120 @@
+{
+  "last_rebalance_date": "2026-05-29",
+  "cash": 0.0,
+  "positions": {
+    "PRIO3": {
+      "symbol": "PRIO3",
+      "entry_date": "2026-05-29",
+      "entry_price": 62.5,
+      "quantity": 106.66666666666667,
+      "peak_price": 62.5
+    },
+    "SEER3": {
+      "symbol": "SEER3",
+      "entry_date": "2026-05-29",
+      "entry_price": 11.64,
+      "quantity": 572.737686139748,
+      "peak_price": 11.64
+    },
+    "BRAP4": {
+      "symbol": "BRAP4",
+      "entry_date": "2026-05-29",
+      "entry_price": 23.2,
+      "quantity": 287.35632183908046,
+      "peak_price": 23.2
+    },
+    "PETR4": {
+      "symbol": "PETR4",
+      "entry_date": "2026-05-29",
+      "entry_price": 41.87,
+      "quantity": 159.22299180001593,
+      "peak_price": 41.87
+    },
+    "VALE3": {
+      "symbol": "VALE3",
+      "entry_date": "2026-05-29",
+      "entry_price": 82.45,
+      "quantity": 80.85708510208207,
+      "peak_price": 82.45
+    },
+    "ABEV3": {
+      "symbol": "ABEV3",
+      "entry_date": "2026-05-29",
+      "entry_price": 16.22,
+      "quantity": 411.01520756267985,
+      "peak_price": 16.22
+    },
+    "UGPA3": {
+      "symbol": "UGPA3",
+      "entry_date": "2026-05-29",
+      "entry_price": 25.86,
+      "quantity": 257.7984016499098,
+      "peak_price": 25.86
+    },
+    "CXSE3": {
+      "symbol": "CXSE3",
+      "entry_date": "2026-05-29",
+      "entry_price": 17.8,
+      "quantity": 374.53183520599254,
+      "peak_price": 17.8
+    },
+    "SAPR11": {
+      "symbol": "SAPR11",
+      "entry_date": "2026-05-29",
+      "entry_price": 38.13,
+      "quantity": 174.84045808200017,
+      "peak_price": 38.13
+    },
+    "BBSE3": {
+      "symbol": "BBSE3",
+      "entry_date": "2026-05-29",
+      "entry_price": 35.25,
+      "quantity": 189.12529550827423,
+      "peak_price": 35.25
+    },
+    "ALOS3": {
+      "symbol": "ALOS3",
+      "entry_date": "2026-05-29",
+      "entry_price": 28.37,
+      "quantity": 234.99001292445072,
+      "peak_price": 28.37
+    },
+    "EGIE3": {
+      "symbol": "EGIE3",
+      "entry_date": "2026-05-29",
+      "entry_price": 33.17,
+      "quantity": 200.98482564566376,
+      "peak_price": 33.17
+    },
+    "IRBR3": {
+      "symbol": "IRBR3",
+      "entry_date": "2026-05-29",
+      "entry_price": 51.51,
+      "quantity": 129.42470717660004,
+      "peak_price": 51.51
+    },
+    "ITUB4": {
+      "symbol": "ITUB4",
+      "entry_date": "2026-05-29",
+      "entry_price": 39.87,
+      "quantity": 167.2100994900092,
+      "peak_price": 39.87
+    },
+    "RENT3": {
+      "symbol": "RENT3",
+      "entry_date": "2026-05-29",
+      "entry_price": 41.91,
+      "quantity": 157.87799252366185,
+      "peak_price": 41.91
+    }
+  },
+  "trades": [],
+  "equity_history": [
+    {
+      "date": "2026-05-29",
+      "equity": 99950.0,
+      "cash": 0.0,
+      "position_value": 99950.0
+    }
+  ]
+}
